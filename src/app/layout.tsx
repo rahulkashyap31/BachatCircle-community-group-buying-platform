@@ -23,9 +23,6 @@ export const metadata: Metadata = {
   description: 'Community group-buying platform for Indian residential societies. Neighbors consolidate grocery orders to negotiate wholesale prices from distributors.',
   keywords: ['BachatCircle', 'Group Buying', 'Society Groceries', 'Indian Residential Societies', 'Community Savings', 'Wholesale Kirana'],
   authors: [{ name: 'BachatCircle Technologies' }],
-  icons: {
-    icon: '/favicon.ico',
-  },
 };
 
 export const viewport: Viewport = {
